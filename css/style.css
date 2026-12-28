@@ -322,7 +322,7 @@ a.rotate-box-1:hover, a.rotate-box-2:hover {
 	display: inline-block;
 	text-align: center;
 	margin-bottom: 15px;
-	margin-right: 75px;
+	margin-right: 25px;
 	margin-top: 10px;
 	float:left;
 	-webkit-transition: all 0.2s ease-in-out;
@@ -332,11 +332,11 @@ a.rotate-box-1:hover, a.rotate-box-2:hover {
 	transition: all 0.2s ease-in-out;
 }
 .rotate-box-1.square-icon .rotate-box-icon, .rotate-box-2.square-icon .rotate-box-icon {
-	width: 65px;
-	height: 65px;
-	line-height: 65px;
+	width: 45px;
+	height: 45px;
+	line-height: 45px;
 	color: #FFF !important;
-	font-size: 30px;
+	font-size: 16px;
 	-webkit-transform: rotate(45deg);
 	-moz-transform: rotate(45deg);
 	-o-transform: rotate(45deg);
