@@ -89,7 +89,7 @@ section {
 	width: 100%;
 	height: 100%;
 	z-index: 99999;
-	background: #FFF url(../img/page-loader.gif) center center no-repeat;
+	background: #000 url(../img/dark-page-loader.gif) center center no-repeat;
 }
 .devider {
 	width: 100%;
@@ -187,7 +187,7 @@ section {
 	padding: 24px 0;
 	margin-left: 35px;
 	text-transform: uppercase;
-	font-size: 15px;
+	font-size: 16px;
 	font-weight: 600;
 }
 
@@ -303,11 +303,13 @@ section {
 .rotate-box-1, .rotate-box-2 {
 	display: inline-block;
 	margin: 30px 0;
+	padding-left: 12px;
 	-webkit-transition: all 0.2s ease-in-out;
 	-moz-transition: all 0.2s ease-in-out;
 	-o-transition: all 0.2s ease-in-out;
 	-ms-transition: all 0.2s ease-in-out;
 	transition: all 0.2s ease-in-out;
+	border-left: 1px solid #E8E8E8
 }
 a.rotate-box-1, a.rotate-box-2 {
 	text-decoration: none;
@@ -320,7 +322,7 @@ a.rotate-box-1:hover, a.rotate-box-2:hover {
 	display: inline-block;
 	text-align: center;
 	margin-bottom: 15px;
-	margin-right: 25px;
+	margin-right: 75px;
 	margin-top: 10px;
 	float:left;
 	-webkit-transition: all 0.2s ease-in-out;
@@ -330,11 +332,11 @@ a.rotate-box-1:hover, a.rotate-box-2:hover {
 	transition: all 0.2s ease-in-out;
 }
 .rotate-box-1.square-icon .rotate-box-icon, .rotate-box-2.square-icon .rotate-box-icon {
-	width: 45px;
-	height: 45px;
-	line-height: 45px;
+	width: 65px;
+	height: 65px;
+	line-height: 65px;
 	color: #FFF !important;
-	font-size: 18px;
+	font-size: 30px;
 	-webkit-transform: rotate(45deg);
 	-moz-transform: rotate(45deg);
 	-o-transform: rotate(45deg);
@@ -384,6 +386,8 @@ a.rotate-box-1:hover, a.rotate-box-2:hover {
 	font-weight: 400;
 }
 .rotate-box-1 p {
+	text-align: justify;
+	font-size: 13px;
 	padding: 0 10px;
 }
 .rotate-box-1 .rotate-box-info {
@@ -809,12 +813,11 @@ ul.social-list {
 }
 ul.social-list li{
 	display: inline-block;
-	margin-right: 20px;
 }
 ul.social-list li .rotate-box-1 {
 	margin: 0;
 }
-ul.social-list li a i {
+/*ul.social-list li a i {
 	color: #fff;
 	font-size:20px;
 }
@@ -1143,3 +1146,33 @@ p.subtitle {
 	transform: rotate(-45deg);
 }
 /* ===== End buttons ===== */
+
+
+
+/* ===== COSTUME ===== */
+.progress .progress-bar {
+    position: relative;
+    overflow: hidden;   /* keeps the shine inside the bar */
+}
+
+/* The shine: a translucent light band sliding left to right */
+.progress .progress-bar::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -60%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg,
+        rgba(255,255,255,0) 0%,
+        rgba(255,255,255,0.4) 50%,
+        rgba(255,255,255,0) 100%);
+    transform: skewX(-20deg);
+    pointer-events: none;
+    animation: bar-shine 3s ease-in-out infinite;
+}
+
+@keyframes bar-shine {
+    0%   { left: -60%; }
+    100% { left: 130%; }
+}
